@@ -278,3 +278,13 @@ section { padding-block: var(--section-y); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Fixes after QA */
+h1, h2, h3, .range, .stat b, .card .num, .brand-name, .lname, .next-list li::before { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+.btn-label-short { display: none; }
+@media (max-width: 560px) {
+  .brand-tag { font-size: 0.6rem; letter-spacing: 0.14em; white-space: nowrap; }
+  .header-nav .btn { white-space: nowrap; }
+  .btn-label-long { display: none; }
+  .btn-label-short { display: inline; }
+}
