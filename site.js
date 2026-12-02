@@ -1,5 +1,5 @@
 /* Lead form destination: change this ONE line when kimberly@robersonprotects.com is ready. */
-var RP_FORM_EMAIL = 'kroberson35@gmail.com';
+var RP_FORM_EMAIL = 'kimberly@robersonprotects.com';
 var RP_FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + RP_FORM_EMAIL;
 var RP_BOOK_URL = 'https://calendly.com/kroberson35/roberson-protects-free-coverage-review';
 (function () {
