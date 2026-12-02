@@ -1,7 +1,7 @@
 (function () {
   var LINKS = {
-    premium: { url: 'https://calendly.com/kroberson35/30min', label: 'Book a Private Wealth Strategy Review' },
-    regular: { url: 'https://calendly.com/kroberson35/no-cost-will', label: 'Book a Financial Analysis (45 min)' }
+    premium: { url: 'https://calendly.com/kroberson35/roberson-protects-free-coverage-review', label: 'Book a Private Wealth Strategy Review' },
+    regular: { url: 'https://calendly.com/kroberson35/roberson-protects-free-coverage-review', label: 'Book a Financial Analysis (45 min)' }
   };
   var tier = document.body.getAttribute('data-tier') || 'regular';
 
@@ -88,7 +88,7 @@
     var original = btn.textContent;
     btn.textContent = 'Sending…';
 
-    fetch('https://formsubmit.co/ajax/kroberson35@gmail.com', {
+    fetch(window.RP_FORM_ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(payload)
