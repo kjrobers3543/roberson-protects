@@ -1,7 +1,7 @@
 (function () {
   var LINKS = {
     premium: { url: 'https://calendly.com/kroberson35/roberson-protects-free-coverage-review', label: 'Book a Private Wealth Strategy Review' },
-    regular: { url: 'https://calendly.com/kroberson35/roberson-protects-free-coverage-review', label: 'Book a Financial Analysis (45 min)' }
+    regular: { url: 'https://calendly.com/kroberson35/roberson-protects-free-coverage-review', label: 'Book a Financial Analysis (30 min)' }
   };
   var tier = document.body.getAttribute('data-tier') || 'regular';
 
@@ -19,7 +19,7 @@
       var l = LINKS[pick];
       var why = premium
         ? 'Based on your answers, the Private Wealth Strategy Review is the better fit: it covers estate liquidity, business and key person planning, premium financing and advanced IUL design.'
-        : 'Based on your answers, the Financial Analysis is the better fit: a 45-minute review of family protection, retirement income and Roth conversion education.';
+        : 'Based on your answers, the Financial Analysis is the better fit: a 30-minute review of family protection, retirement income and Roth conversion education.';
       out.innerHTML = '<p style="margin:0 0 .9rem">' + why + '</p><a class="btn btn-primary" target="_blank" rel="noopener" href="' + l.url + '">' + l.label + '</a>';
       out.classList.add('show');
     });
