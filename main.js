@@ -65,7 +65,7 @@
     var range = form.querySelector('#asset_range').value;
     var route = range === '5m-plus' ? 'premium' : 'regular';
     var payload = {
-      _subject: tier === 'premium' ? 'GFI Guide Request – Premium' : 'GFI Guide Request – Regular',
+      _subject: tier === 'premium' ? 'Roberson Protects Guide Request – Premium' : 'Roberson Protects Guide Request – Regular',
       _template: 'table',
       _captcha: 'false',
       _honey: '',
