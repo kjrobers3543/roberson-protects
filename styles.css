@@ -572,3 +572,4 @@ blockquote.pull { margin: 1rem 0; padding: 1rem 1.25rem; border-left: 3px solid 
 .brand{flex-direction:row;align-items:center;gap:.6rem}.brand-text{display:flex;flex-direction:column;line-height:1.1}.brand-logo{width:44px;height:44px;flex:none}
 @media (max-width:480px){.brand-logo{width:36px;height:36px}}
 .brand-tag{white-space:nowrap}
+@media (max-width:480px){.brand-logo{width:32px;height:32px}.brand{gap:.45rem}.brand-tag{display:none}}
