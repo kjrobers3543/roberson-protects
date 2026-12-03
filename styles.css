@@ -568,3 +568,7 @@ blockquote.pull { margin: 1rem 0; padding: 1rem 1.25rem; border-left: 3px solid 
 .spec-list a.tel { white-space: nowrap; }
 @media (max-width: 1000px) { .retire-hero-grid, .aud-panel { grid-template-columns: 1fr; } .step-grid { grid-template-columns: 1fr; } }
 .site-nav .nav-link, .nav-drop-btn { white-space: nowrap; }
+
+.brand{flex-direction:row;align-items:center;gap:.6rem}.brand-text{display:flex;flex-direction:column;line-height:1.1}.brand-logo{width:44px;height:44px;flex:none}
+@media (max-width:480px){.brand-logo{width:36px;height:36px}}
+.brand-tag{white-space:nowrap}
