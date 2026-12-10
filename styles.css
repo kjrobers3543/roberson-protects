@@ -573,3 +573,12 @@ blockquote.pull { margin: 1rem 0; padding: 1rem 1.25rem; border-left: 3px solid 
 @media (max-width:480px){.brand-logo{width:36px;height:36px}}
 .brand-tag{white-space:nowrap}
 @media (max-width:480px){.brand-logo{width:32px;height:32px}.brand{gap:.45rem}.brand-tag{display:none}}
+.footer-tag { color: var(--gold); font-weight: 600; font-size: var(--text-sm); margin: .75rem 0 .25rem; }
+.value-card { min-height: 0; }
+.value-card:hover { transform: none; }
+.book-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.book-card { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: var(--radius-lg); padding: 1.25rem 1.4rem; }
+.book-card h3 { margin: 0 0 .2rem; font-size: var(--text-lg); font-family: var(--font-display); font-weight: 600; }
+.book-card .author { color: var(--muted); font-size: var(--text-sm); margin: 0 0 .6rem; }
+.book-card p { margin: 0; }
+.book-note { color: var(--muted); font-size: var(--text-sm); margin-top: 1.25rem; max-width: 75ch; }
