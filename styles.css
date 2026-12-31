@@ -582,3 +582,5 @@ blockquote.pull { margin: 1rem 0; padding: 1rem 1.25rem; border-left: 3px solid 
 .book-card .author { color: var(--muted); font-size: var(--text-sm); margin: 0 0 .6rem; }
 .book-card p { margin: 0; }
 .book-note { color: var(--muted); font-size: var(--text-sm); margin-top: 1.25rem; max-width: 75ch; }
+.book-link { color: inherit; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.book-link:hover { color: var(--text); }

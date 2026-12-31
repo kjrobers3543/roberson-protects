@@ -103,7 +103,7 @@
           '<span class="eyebrow">Request received</span>' +
           '<h3>Thank you, ' + escapeHtml(payload.first_name) + '.</h3>' +
           '<p>Kimberly will email your guide to <strong>' + escapeHtml(payload.email) + '</strong>. ' +
-          'The next step is a short call to talk through your situation. Appointments are available daily, 5:30–9 pm ET.</p>' +
+          'The next step is a short call to talk through your situation. <a class="book-link" href="https://calendly.com/kroberson35/roberson-protects-free-coverage-review" target="_blank" rel="noopener">Appointments are available daily, 5:30–9 pm ET</a>.</p>' +
           '<a class="btn btn-primary" target="_blank" rel="noopener" href="' + l.url + '">' + l.label + '</a>' +
           '</div>';
         document.getElementById('thanks').focus();
